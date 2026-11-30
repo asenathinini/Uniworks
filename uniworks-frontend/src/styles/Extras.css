@@ -1,0 +1,240 @@
+/* Styles for the parts added when the frontend was connected to the real backend */
+.status.withdrawn,
+.status.cancelled,
+.status.closed {
+    background: #f1f1f2;
+    color: #6b6b73
+}
+
+.status.in_progress,
+.status.open {
+    background: var(--purple-soft);
+    color: var(--purple)
+}
+
+.status.completed {
+    background: #eaf8ef;
+    color: #167447
+}
+
+.dashboard-section a,
+.application-row a {
+    color: var(--purple);
+    text-decoration: none
+}
+
+.dashboard-head .btn-black {
+    text-decoration: none
+}
+
+.review-form {
+    display: grid;
+    gap: 12px;
+    background: var(--purple-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 4px 0 14px
+}
+
+.review-form label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600
+}
+
+.review-form select,
+.review-form textarea,
+.apply-form input,
+.apply-form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff
+}
+
+.review-form-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end
+}
+
+.apply-form {
+    display: grid;
+    gap: 12px;
+    margin-top: 18px;
+    border-top: 1px solid #eee;
+    padding-top: 16px
+}
+
+.apply-form label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600
+}
+
+.profile-reviews {
+    border-top: 1px solid #eee;
+    margin-top: 25px;
+    padding-top: 20px
+}
+
+.profile-reviews h3 {
+    font: 600 18px Poppins
+}
+
+.review-item {
+    padding: 12px 0;
+    border-top: 1px solid #f0f0f0
+}
+
+.review-item p {
+    margin: 4px 0 0;
+    color: #555
+}
+
+.check-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px
+}
+
+.check-grid label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 400
+}
+
+.check-grid input {
+    width: auto
+}
+
+.talent-initial {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--purple-soft), var(--purple-100));
+    color: var(--purple);
+    font: 800 60px Poppins
+}
+
+
+
+/* ---------- Modern, restrained UniWorks refresh ---------- */
+:root {
+  --ink: #171717;
+  --black: #242424;
+  --muted: #68656d;
+  --bg: #ffffff;
+  --surface: #f7f7f8;
+  --border: #e8e6eb;
+  --shadow-sm: 0 2px 8px rgba(20, 20, 20, .04);
+  --shadow-md: 0 8px 24px rgba(20, 20, 20, .06);
+  --shadow-lg: 0 18px 42px rgba(20, 20, 20, .09);
+}
+
+/* A lighter, contemporary type system: still large, never chunky. */
+html, body, #root {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+h1, h2, h3, h4, h5, h6,
+.hero-title, .admin-heading h1, .dashboard-head h1,
+.jobs-header h1, .category-header h1, .form-card h1 {
+  font-family: 'Manrope', 'DM Sans', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.16;
+  color: #211c24;
+}
+h1 { font-size: clamp(2.15rem, 4vw, 3.25rem); }
+h2 { font-size: clamp(1.65rem, 2.8vw, 2.25rem); }
+h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+p, li, label, input, select, textarea {
+  line-height: 1.65;
+}
+.hero-title, .admin-heading h1, .form-card h1 {
+  color: var(--purple) !important;
+}
+
+/* Replace large purple slabs with white / soft neutral surfaces. */
+.jobs-header, .dashboard-head, .category-header {
+  color: var(--ink) !important;
+  background: #fff !important;
+  border: 1px solid var(--border);
+  border-radius: 18px !important;
+  box-shadow: none !important;
+}
+.jobs-header h1, .dashboard-head h1, .category-header h1 {
+  color: var(--purple) !important;
+}
+.jobs-header p, .dashboard-head p, .category-header p {
+  color: var(--muted) !important;
+}
+.jobs-header::before, .jobs-header::after,
+.dashboard-head::before, .dashboard-head::after,
+.category-header::before, .category-header::after {
+  display: none !important;
+}
+.hero-section {
+  background: linear-gradient(180deg, #faf8fb 0%, #fff 76%) !important;
+}
+.hero-blob { opacity: .22 !important; }
+.site-footer {
+  background: #202020 !important;
+  color: #fff;
+}
+.site-footer::before { height: 3px !important; }
+
+/* Keep brand colour as an accent rather than the default for every control. */
+.btn-black, .btn-black-small, .auth-submit {
+  background: #202020 !important;
+  border-color: #202020 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-black:hover, .btn-black-small:hover, .auth-submit:hover {
+  background: var(--purple-dark) !important;
+  border-color: var(--purple-dark) !important;
+}
+.btn-outline, .btn-outline-small, .btn-back {
+  color: var(--purple) !important;
+  border-color: #ded4e5 !important;
+  background: #fff !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-outline:hover, .btn-outline-small:hover, .btn-back:hover {
+  background: #faf7fc !important;
+  border-color: var(--purple) !important;
+}
+.btn-gold {
+  color: #262026 !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.hero-badge, .hero-tag {
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: .01em !important;
+}
+.card, .category-card, .profile-card, .payment-card, .form-card,
+.stats-grid > div, .job-card, .application-card {
+  box-shadow: 0 4px 18px rgba(20, 20, 20, .045);
+}
+a { transition: color .18s ease; }
+:focus-visible {
+  outline-color: rgba(90, 20, 126, .55) !important;
+}
+@media (max-width: 650px) {
+  .hero-title { font-size: clamp(2rem, 8vw, 2.6rem) !important; }
+  .jobs-header, .dashboard-head, .category-header { padding: 24px !important; }
+}

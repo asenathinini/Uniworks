@@ -1,0 +1,78 @@
+/*
+-- Query: SELECT * FROM uniworks_db.courses
+LIMIT 0, 1000
+
+-- Date: 2026-11-05 19:31
+*/
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (1,'1','Bachelor of Food Science and Technology',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (2,'1','Diploma in Nature Conservation',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (3,'1','Diploma in Marine Science',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (4,'1','Diploma in Environmental Management',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (5,'1','Bachelor in Environmental Health',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (6,'1','Diploma in Horticulture',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (7,'1','Diploma in Landscape Architecture',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (8,'1','Diploma in Mathematical Sciences',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (9,'1','Diploma in Agriculture',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (10,'1','Diploma in Agricultural Management',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (11,'1','Diploma in Biotechnology',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (12,'1','Diploma in Analytical Chemistry',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (13,'1','Diploma in Consumer Science: Food and Nutrition',NULL,1);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (14,'1','Diploma in Entrepreneurship',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (15,'1','Diploma in Operations Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (16,'1','Diploma in Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (17,'1','Diploma in Marketing',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (18,'1','Diploma in Public Administration',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (19,'1','Diploma in Sport and Leisure Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (20,'1','Diploma in Tourism',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (21,'1','Diploma in Events Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (22,'1','Diploma in Hospitality and Hotel Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (23,'1','Diploma in Hospitality and Food and Beverage Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (24,'1','Diploma in Hospitality Management and Professional Cookery',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (25,'1','Diploma in Real Estate',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (26,'1','Diploma in Retail Business Management',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (27,'1','Diploma in Banking',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (28,'1','Bachelor of Paralegal Studies',NULL,2);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (29,'1','Bachelor of Education in Foundation Phase Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (30,'1','Bachelor of Education in Intermediate Phase Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (31,'1','Bachelor of Education in Senior Phase and FET Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (32,'1','Diploma in Grade R Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (33,'1','Diploma in Early Childhood Care and Education',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (34,'1','Advanced Diploma in Adult and Community Education and Training Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (35,'1','Advanced Diploma in Technical and Vocational Teaching',NULL,3);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (36,'1','Bachelor of Emergency Medical Care',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (37,'1','Bachelor of Emergency Medical Care (Extended)',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (38,'1','Higher Certificate in Emergency Medical Care',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (39,'1','Higher Certificate in Dental Assisting',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (40,'1','Bachelor of Health Sciences in Dental Technology',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (41,'1','Bachelor of Health Sciences in Medical Laboratory Sciences',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (42,'1','Bachelor of Health Sciences in Opticianry',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (43,'1','BSc in Medical Imaging and Therapeutic Sciences: Diagnostic Radiography',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (44,'1','BSc in Medical Imaging and Therapeutic Sciences: Radiation Therapy',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (45,'1','BSc in Medical Imaging and Therapeutic Sciences: Nuclear Medicine Technology',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (46,'1','BSc in Medical Imaging and Therapeutic Sciences: Diagnostic Ultrasound',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (47,'1','Diploma in Somatology',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (48,'1','Advanced Diploma in Somatology',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (49,'1','Bachelor of Nursing',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (50,'1','Bachelor of Nursing (Extended)',NULL,4);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (51,'1','Diploma in Architectural Technology',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (52,'1','Diploma in Interior Design',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (53,'1','Diploma in Fashion',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (54,'1','Diploma in Visual Communication Design',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (55,'1','Diploma in Product Design',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (56,'1','Diploma in Jewellery Design and Manufacture',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (57,'1','Diploma in Urban and Regional Planning',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (58,'1','Diploma in Film Production',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (59,'1','Diploma in Information and Communication Technology',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (60,'1','Diploma in Information Technology',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (61,'1','Diploma in Applications Development',NULL,5);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (62,'1','Diploma in Chemical Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (63,'1','Bachelor of Engineering Technology in Chemical Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (64,'1','Diploma in Civil Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (65,'1','Bachelor of Engineering Technology in Civil Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (66,'1','Diploma in Geomatics (Surveying and Cartography)',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (67,'1','Diploma in Construction',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (68,'1','Diploma in Clothing and Textile Technology',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (69,'1','Diploma in Engineering Technology in Computer Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (70,'1','Diploma in Electrical Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (71,'1','Diploma in Mechanical Engineering',NULL,6);
+INSERT INTO `` (`course_id`,`active`,`course_name`,`qualification_code`,`study_field_id`) VALUES (72,'1','Bachelor of Marine Engineering',NULL,6);

@@ -1,0 +1,109 @@
+/* UniWorks footer — matches the homepage design (light grey surface, DM Sans / Manrope, purple + gold) */
+
+.site-footer {
+  --uw-purple: #54216f;
+  --uw-purple-soft: #f5eff8;
+  --uw-gold: #f4bd42;
+  --uw-ink: #211b25;
+  --uw-line: #e9e3ed;
+
+  position: relative;
+  margin-top: 40px;
+  padding: 56px 6% 0;
+  background: #f2f2f3;
+  border-top: 1px solid #e2dfe5;
+  color: #29272e;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+/* Same purple-to-gold line as the navbar */
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--uw-purple) 0%, var(--uw-purple) 70%, var(--uw-gold) 100%) !important;
+}
+
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+/* Brand block */
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.footer-logo-badge {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--uw-line);
+  border-radius: 14px;
+  background: #fff;
+}
+.footer-logo-badge img { height: 40px; width: auto; }
+.site-footer strong {
+  font: 800 22px 'Manrope', 'DM Sans', sans-serif !important;
+  letter-spacing: -.04em;
+}
+.footer-brand p {
+  max-width: 340px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Link columns */
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.footer-col h4 {
+  margin: 0 0 6px;
+  font: 700 12px 'Manrope', 'DM Sans', sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.footer-col a,
+.footer-col span {
+  font-size: 15px;
+  font-weight: 500;
+}
+.footer-col a {
+  width: fit-content;
+  text-decoration: none;
+  transition: transform .15s ease, color .15s ease;
+}
+.footer-col a:hover { transform: translateX(3px); }
+
+/* Bottom bar */
+.footer-bottom {
+  max-width: 1180px;
+  margin: 48px auto 0;
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid #d9d6de;
+  font-size: 13.5px;
+}
+
+@media (max-width: 850px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .footer-inner { grid-template-columns: 1fr; }
+}

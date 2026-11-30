@@ -1,0 +1,274 @@
+.auth-page {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(150deg, var(--purple-dark) 0%, var(--purple) 55%, #7a2aa3 100%);
+    display: grid;
+    place-items: center;
+    padding: 40px 20px
+}
+
+.auth-page::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: var(--gold);
+    right: -170px;
+    top: -170px;
+    opacity: .95
+}
+
+.auth-page::after {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .08);
+    left: -130px;
+    bottom: -150px
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 480px;
+    position: relative;
+    z-index: 1
+}
+
+.auth-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 38px 36px;
+    box-shadow: 0 30px 80px rgba(20, 0, 35, .4);
+    border-top: 6px solid var(--gold)
+}
+
+.signup-card {
+    max-width: 100%
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 26px
+}
+
+.auth-logo {
+    display: inline-block
+}
+
+.auth-logo img {
+    display: block;
+    height: 130px;
+    width: auto;
+    margin: 0 auto;
+    transition: transform .25s ease
+}
+
+.auth-logo:hover img {
+    transform: scale(1.04) rotate(-2deg)
+}
+
+.auth-header h1 {
+    font: 700 28px Poppins, sans-serif;
+    color: var(--purple);
+    margin: 10px 0 6px
+}
+
+.auth-header p {
+    color: var(--muted);
+    margin: 0
+}
+
+.auth-form {
+    display: grid;
+    gap: 17px
+}
+
+.form-group {
+    display: grid;
+    gap: 7px
+}
+
+.form-group label {
+    font: 600 14px Poppins, sans-serif;
+    color: var(--ink)
+}
+
+.form-group input,
+.form-group select {
+    padding: 13px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    background: #fcfbfd;
+    transition: border-color .15s ease, box-shadow .15s ease, background .15s ease
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--purple);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(90, 20, 126, .12)
+}
+
+.auth-submit {
+    border: 0;
+    border-radius: 12px;
+    background: var(--purple);
+    color: #fff;
+    padding: 14px;
+    font: 600 16px Poppins, sans-serif;
+    box-shadow: 0 8px 20px rgba(90, 20, 126, .3);
+    margin-top: 4px
+}
+
+.auth-submit:hover:not(:disabled) {
+    background: var(--purple-dark);
+    transform: translateY(-2px)
+}
+
+.auth-submit:disabled {
+    opacity: .6;
+    cursor: not-allowed
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 14.5px
+}
+
+.auth-footer a {
+    color: var(--purple);
+    font-weight: 700;
+    margin-left: 6px;
+    border-bottom: 2px solid var(--gold)
+}
+
+@media(max-width:520px) {
+    .auth-card {
+        padding: 30px 22px
+    }
+}
+
+
+
+/* ---------- Modern, restrained UniWorks refresh ---------- */
+:root {
+  --ink: #171717;
+  --black: #242424;
+  --muted: #68656d;
+  --bg: #ffffff;
+  --surface: #f7f7f8;
+  --border: #e8e6eb;
+  --shadow-sm: 0 2px 8px rgba(20, 20, 20, .04);
+  --shadow-md: 0 8px 24px rgba(20, 20, 20, .06);
+  --shadow-lg: 0 18px 42px rgba(20, 20, 20, .09);
+}
+
+/* A lighter, contemporary type system: still large, never chunky. */
+html, body, #root {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+h1, h2, h3, h4, h5, h6,
+.hero-title, .admin-heading h1, .dashboard-head h1,
+.jobs-header h1, .category-header h1, .form-card h1 {
+  font-family: 'Manrope', 'DM Sans', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.16;
+  color: #211c24;
+}
+h1 { font-size: clamp(2.15rem, 4vw, 3.25rem); }
+h2 { font-size: clamp(1.65rem, 2.8vw, 2.25rem); }
+h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+p, li, label, input, select, textarea {
+  line-height: 1.65;
+}
+.hero-title, .admin-heading h1, .form-card h1 {
+  color: var(--purple) !important;
+}
+
+/* Replace large purple slabs with white / soft neutral surfaces. */
+.jobs-header, .dashboard-head, .category-header {
+  color: var(--ink) !important;
+  background: #fff !important;
+  border: 1px solid var(--border);
+  border-radius: 18px !important;
+  box-shadow: none !important;
+}
+.jobs-header h1, .dashboard-head h1, .category-header h1 {
+  color: var(--purple) !important;
+}
+.jobs-header p, .dashboard-head p, .category-header p {
+  color: var(--muted) !important;
+}
+.jobs-header::before, .jobs-header::after,
+.dashboard-head::before, .dashboard-head::after,
+.category-header::before, .category-header::after {
+  display: none !important;
+}
+.hero-section {
+  background: linear-gradient(180deg, #faf8fb 0%, #fff 76%) !important;
+}
+.hero-blob { opacity: .22 !important; }
+.site-footer {
+  background: #202020 !important;
+  color: #fff;
+}
+.site-footer::before { height: 3px !important; }
+
+/* Keep brand colour as an accent rather than the default for every control. */
+.btn-black, .btn-black-small, .auth-submit {
+  background: #202020 !important;
+  border-color: #202020 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-black:hover, .btn-black-small:hover, .auth-submit:hover {
+  background: var(--purple-dark) !important;
+  border-color: var(--purple-dark) !important;
+}
+.btn-outline, .btn-outline-small, .btn-back {
+  color: var(--purple) !important;
+  border-color: #ded4e5 !important;
+  background: #fff !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-outline:hover, .btn-outline-small:hover, .btn-back:hover {
+  background: #faf7fc !important;
+  border-color: var(--purple) !important;
+}
+.btn-gold {
+  color: #262026 !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.hero-badge, .hero-tag {
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: .01em !important;
+}
+.card, .category-card, .profile-card, .payment-card, .form-card,
+.stats-grid > div, .job-card, .application-card {
+  box-shadow: 0 4px 18px rgba(20, 20, 20, .045);
+}
+a { transition: color .18s ease; }
+:focus-visible {
+  outline-color: rgba(90, 20, 126, .55) !important;
+}
+@media (max-width: 650px) {
+  .hero-title { font-size: clamp(2rem, 8vw, 2.6rem) !important; }
+  .jobs-header, .dashboard-head, .category-header { padding: 24px !important; }
+}

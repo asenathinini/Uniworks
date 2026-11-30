@@ -1,0 +1,198 @@
+/* UniWorks — restrained modern styling. Preserve the existing brand palette. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+  --ink: #222126;
+  --black: #222126;
+  --muted: #35333a;
+  --bg: #fff;
+  --surface: #f5f5f6;
+  --border: #e8e2ec;
+  --shadow-sm: 0 2px 8px rgba(31, 18, 38, .045);
+  --shadow-md: 0 8px 24px rgba(31, 18, 38, .075);
+  --shadow-lg: 0 18px 42px rgba(31, 18, 38, .11);
+}
+
+html, body, #root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #252329;
+}
+
+/* Large, elegant headings: brand purple remains visible, without heavy weights. */
+h1, h2, h3, h4, h5, h6,
+.hero-title, .admin-heading h1, .dashboard-head h1,
+.jobs-header h1, .category-header h1, .form-card h1 {
+  font-family: 'Manrope', 'DM Sans', sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: -.04em !important;
+  line-height: 1.13;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.5rem, 5.2vw, 4.4rem); }
+h2 { font-size: clamp(1.9rem, 3.5vw, 3rem); }
+h3 { font-size: clamp(1.3rem, 2.2vw, 1.7rem); }
+.hero-content h1, .hero-title, .admin-heading h1, .form-card h1,
+.jobs-header h1, .dashboard-head h1, .category-header h1,
+.section-title-wrapper h2 { color: var(--purple, #5a147e) !important; }
+.hero-content h1 .hl { color: #222126 !important; }
+.hero-content h1 .hl::after { background: var(--gold, #fdb515) !important; opacity: .95; }
+
+/* Small/supporting copy must stay readable. Do not recolour brand stats pale purple. */
+p, li, label, small, .muted, .subtitle, .description,
+.stats-grid, .stats-grid *, .stat, .stat-item, .hero-stats,
+.footer-brand p, .footer-col a, .footer-col span, .footer-bottom {
+  color: #29272e;
+}
+input, select, textarea { color: #222126; }
+.stats-grid strong, .stats-grid b, .stat strong, .stat-item strong {
+  color: var(--purple, #5a147e);
+}
+
+/* Keep existing purple panels/brand artwork. Only refine their shape and typography. */
+.jobs-header, .dashboard-head, .category-header {
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.jobs-header h1, .dashboard-head h1, .category-header h1 { color: #fff !important; }
+.jobs-header p, .dashboard-head p, .category-header p { color: rgba(255,255,255,.92) !important; }
+
+/* Footer alone gets the light-grey treatment requested. */
+.site-footer {
+  background: #f2f2f3 !important;
+  color: #252329 !important;
+  border-top: 1px solid #e2dfe5;
+  padding-top: 48px;
+}
+.site-footer::before { height: 3px !important; background: var(--purple, #5a147e) !important; }
+.site-footer strong { color: #222126 !important; font-family: 'Manrope', sans-serif !important; font-weight: 600 !important; }
+.site-footer p, .site-footer a, .site-footer span, .site-footer li,
+.footer-brand p, .footer-col a, .footer-col span, .footer-bottom { color: #29272e !important; }
+.site-footer .footer-col h4, .footer-col h4 { color: var(--purple, #5a147e) !important; }
+.footer-bottom { border-top-color: #d9d6de !important; }
+.site-footer a:hover, .footer-col a:hover { color: var(--purple, #5a147e) !important; }
+
+/* Primary actions only: secondary links are not rendered as extra buttons. */
+.btn-black, .btn-black-small, .auth-submit {
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.btn-black, .btn-black-small {
+  background: #222126;
+  border-color: #222126;
+  color: #fff;
+}
+.btn-black:hover, .btn-black-small:hover, .auth-submit:hover {
+  background: var(--purple-dark, #3f0e59) !important;
+  border-color: var(--purple-dark, #3f0e59) !important;
+  transform: translateY(-1px);
+}
+.btn-outline, .btn-outline-small, .btn-back {
+  color: #29272e;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  box-shadow: none;
+}
+.btn-outline:hover, .btn-outline-small:hover, .btn-back:hover { color: var(--purple, #5a147e) !important; }
+.btn-gold { box-shadow: none !important; font-family: 'DM Sans', Arial, sans-serif !important; font-weight: 600 !important; border-radius: 8px !important; }
+.hero-badge, .hero-tag { font-family: 'DM Sans', Arial, sans-serif !important; font-weight: 600 !important; }
+.card, .category-card, .profile-card, .payment-card, .form-card,
+.stats-grid > div, .job-card, .application-card { box-shadow: 0 4px 18px rgba(31,18,38,.045); }
+a { transition: color .18s ease; }
+:focus-visible { outline-color: rgba(90,20,126,.7) !important; }
+@media (max-width: 650px) {
+  h1 { font-size: clamp(2.25rem, 9vw, 3.2rem); }
+  .hero-title { font-size: clamp(2.2rem, 9vw, 3rem) !important; }
+  .jobs-header, .dashboard-head, .category-header { padding: 24px !important; }
+}
+
+/* FINAL READABILITY FIX: supporting/small text is black, never muted. */
+:root {
+  --muted: #000000 !important;
+  --text-muted: #000000 !important;
+  --text-secondary: #000000 !important;
+  --muted-foreground: #000000 !important;
+  --secondary-foreground: #000000 !important;
+}
+
+p, li, label, small, caption, figcaption,
+.subtitle, .description, .muted, .text-muted, .text-secondary,
+.helper-text, .hint, .form-hint, .field-hint, .supporting-text,
+.stats-grid, .stats-grid *, .stat, .stat-item, .hero-stats,
+.footer-brand p, .footer-col a, .footer-col span, .footer-bottom,
+.card p, .card li, .job-card p, .profile-card p,
+input::placeholder, textarea::placeholder,
+nav small, nav p, nav li, header small, header p, header li,
+main small, main p, main li,
+.site-footer small, .site-footer p, .site-footer li,
+.site-footer a, .site-footer span, .site-footer label {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+/* Footer background only: light grey, with readable black text. */
+.site-footer, footer {
+  background-color: #f2f2f3 !important;
+  color: #000000 !important;
+}
+.site-footer *, footer * {
+  opacity: 1;
+}
+.site-footer p, .site-footer li, .site-footer a, .site-footer span,
+footer p, footer li, footer a, footer span {
+  color: #000000 !important;
+}
+.site-footer h1, .site-footer h2, .site-footer h3, .site-footer h4,
+footer h1, footer h2, footer h3, footer h4 {
+  color: var(--purple, #5a147e) !important;
+}
+
+
+
+/* Screenshot-specific correction: restore contrast in the homepage trust strip
+   and ensure the active hero toggle is visibly selected. */
+.strip {
+  background: #fbf7fd !important;
+  color: #000 !important;
+  border-top: 1px solid #eadcf2;
+  border-bottom: 1px solid #eadcf2;
+}
+.strip-inner,
+.strip-inner span,
+.strip-inner p,
+.strip-inner li {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+.strip-inner strong {
+  color: var(--purple, #5a147e) !important;
+  opacity: 1 !important;
+}
+.hero-trust,
+.hero-trust li,
+.hero-trust span,
+.hero-content > p {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+/* Active toggle was rendering as a white-on-white blank pill. */
+.hero-toggle-buttons .toggle-btn.active-mode {
+  background: var(--purple, #5a147e) !important;
+  color: #fff !important;
+  border: 1px solid var(--purple, #5a147e) !important;
+  opacity: 1 !important;
+  box-shadow: none !important;
+}
+.hero-toggle-buttons .toggle-btn:not(.active-mode) {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+/* Keep the hero illustration and purple brand elements untouched. */
+.hero-circle,
+.hero-ring,
+.hero-mascot,
+.hero-visual {
+  visibility: visible;
+}
