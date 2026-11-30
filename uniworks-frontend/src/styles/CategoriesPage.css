@@ -1,0 +1,77 @@
+/* Categories page. Typography, colours, buttons, tiles, cards and the CTA banner all come from Home.css;
+   this file only adds what the page needs on top. */
+
+/* Shorter hero, single column */
+.categories-page .page-hero { min-height: clamp(400px, 56vh, 520px); padding-top: 92px; }
+.categories-page .page-hero .hero-grid { grid-template-columns: minmax(0, 760px); align-items: center; }
+.categories-page .page-hero .hero-content { padding-bottom: 36px; }
+.categories-page .page-hero .hero-content h1 { margin-top: 22px; }
+.categories-page .page-hero .hero-cta-row { margin-top: 4px; }
+
+.crumbs { display: flex; align-items: center; gap: 9px; margin-bottom: 22px; color: rgba(255,255,255,.7); font-size: 13px; font-weight: 600; }
+.crumbs a { color: rgba(255,255,255,.85); text-decoration: none; }
+.crumbs a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.crumbs [aria-current] { color: #fff; }
+
+/* Category tiles are buttons here, so reset button defaults */
+.categories-page .categories-section { padding-top: 82px; }
+.tile-btn { width: 100%; padding: 0; font: inherit; text-align: left; cursor: pointer; }
+.tile-btn.active { border-color: var(--uw-purple); box-shadow: 0 0 0 3px rgba(84,33,111,.14), 0 16px 35px rgba(47,24,55,.12); }
+.tile-btn.active .tile-icon { background: var(--uw-gold); color: var(--uw-purple-dark); }
+.tile-btn:focus-visible { outline: 3px solid #d39d2e; outline-offset: 4px; }
+.categories-page .tile-copy { text-align: left; }
+
+/* Panel that appears when a category is selected */
+.selected-panel { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-top: 30px; padding: 30px 34px; border: 1px solid #e8deeb; border-left: 4px solid var(--uw-gold); border-radius: 12px; background: #f7f2f8; animation: panel-in .25s ease; }
+.selected-panel h3 { margin: 8px 0 6px; color: var(--uw-ink); font-size: 24px; font-weight: 800; }
+.selected-panel p { margin: 0; font-size: 14px; }
+.panel-actions { display: flex; flex-shrink: 0; flex-wrap: wrap; gap: 10px; }
+@keyframes panel-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+/* Student directory */
+.talent-section { scroll-margin-top: 20px; }
+.talent-section .section-heading-row { align-items: flex-end; }
+.link-button { flex-shrink: 0; padding: 0 0 8px; border: 0; background: none; color: var(--uw-purple); font: 700 13px 'DM Sans', sans-serif; text-decoration: underline; text-decoration-color: var(--uw-gold); text-underline-offset: 5px; cursor: pointer; }
+.talent-toolbar { display: flex; gap: 12px; margin-bottom: 16px; }
+.search-field { position: relative; flex: 1; display: block; }
+.search-field svg { position: absolute; top: 50%; left: 16px; transform: translateY(-50%); color: #8c8292; pointer-events: none; }
+.talent-toolbar input, .talent-toolbar select { width: 100%; min-height: 50px; border: 1px solid #e0d6e4; border-radius: 8px; background: #fff; color: var(--uw-ink); font: 500 14px 'DM Sans', sans-serif; outline: none; transition: border-color .2s ease, box-shadow .2s ease; }
+.talent-toolbar input { padding: 12px 16px 12px 46px; }
+.talent-toolbar select { width: auto; min-width: 150px; padding: 12px 16px; cursor: pointer; }
+.talent-toolbar input:focus, .talent-toolbar select:focus { border-color: var(--uw-purple); box-shadow: 0 0 0 3px rgba(84,33,111,.12); }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.chip { padding: 9px 16px; border: 1px solid #e0d6e4; border-radius: 999px; background: #fff; color: #5c5562; font: 700 13px 'DM Sans', sans-serif; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.chip:hover { border-color: var(--uw-purple); color: var(--uw-purple); }
+.chip.on { background: var(--uw-purple); border-color: var(--uw-purple); color: #fff; }
+
+.categories-page .empty-state { background: #fff; }
+.categories-page .empty-state strong { display: block; color: var(--uw-ink); font: 700 17px 'Manrope', sans-serif; }
+.categories-page .empty-state p { margin: 6px 0 18px; }
+.categories-page .btn-black:disabled { opacity: .6; cursor: progress; transform: none; }
+
+/* Loading skeletons */
+.skeleton { border-radius: 12px; background: linear-gradient(100deg, #eee7f0 30%, #f7f2f8 50%, #eee7f0 70%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+.skeleton-tile { height: 360px; }
+.skeleton-card { height: 320px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+@media (max-width: 1000px) {
+  .categories-page .page-hero .hero-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .categories-page .page-hero { padding-top: 76px; }
+  .selected-panel { align-items: flex-start; flex-direction: column; padding: 24px; }
+  .talent-toolbar { flex-direction: column; }
+  .talent-toolbar select { width: 100%; }
+  .talent-section .section-heading-row { align-items: flex-start; flex-direction: column; gap: 6px; }
+}
+@media (max-width: 560px) {
+  .panel-actions { width: 100%; }
+  .panel-actions button { flex: 1; }
+  .chip-row { flex-wrap: nowrap; margin-right: -20px; padding-right: 20px; overflow-x: auto; scrollbar-width: none; }
+  .chip { flex-shrink: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton, .selected-panel { animation: none; }
+}

@@ -1,0 +1,287 @@
+.dashboard-page {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 44px 20px 70px
+}
+
+.dashboard-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px
+}
+
+.dashboard-head h1 {
+    font: 800 34px Poppins, sans-serif;
+    margin: 12px 0 6px
+}
+
+.dashboard-head p {
+    margin: 0
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px
+}
+
+.stats-grid>div {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--gold);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    transition: transform .2s ease, box-shadow .2s ease
+}
+
+.stats-grid>div:nth-child(2) {
+    border-left-color: var(--purple)
+}
+
+.stats-grid>div:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md)
+}
+
+.stats-grid strong {
+    display: block;
+    font: 800 38px Poppins, sans-serif;
+    color: var(--purple);
+    line-height: 1.1
+}
+
+.stats-grid span {
+    color: var(--muted);
+    font-weight: 500
+}
+
+.dashboard-section {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm)
+}
+
+.dashboard-section h2 {
+    font: 700 22px Poppins, sans-serif;
+    color: var(--purple);
+    margin: 0 0 18px
+}
+
+.dashboard-section h2::after {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 4px;
+    border-radius: 9px;
+    background: var(--gold);
+    margin-top: 8px
+}
+
+.dashboard-job,
+.application-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    padding: 18px 0;
+    border-top: 1px solid #f0ebf3
+}
+
+.dashboard-job h3,
+.application-row h3 {
+    margin: 0 0 5px;
+    font: 600 16px Poppins, sans-serif;
+    color: var(--ink)
+}
+
+.dashboard-job p,
+.application-row p,
+.application-row small {
+    color: var(--muted);
+    margin: 0
+}
+
+.application-row small {
+    display: block;
+    margin-top: 8px
+}
+
+.application-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap
+}
+
+.status {
+    font: 700 11px Poppins, sans-serif;
+    letter-spacing: .03em;
+    border-radius: 99px;
+    padding: 6px 11px;
+    background: #f4f4f5
+}
+
+.status.accepted {
+    background: #eaf8ef;
+    color: #167447
+}
+
+.status.rejected {
+    background: #fff0f0;
+    color: #b42318
+}
+
+.status.pending {
+    background: var(--gold-soft);
+    color: #8a6100
+}
+
+@media(max-width:700px) {
+
+    .dashboard-head,
+    .dashboard-job,
+    .application-row {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+
+.application-status-note {
+    display: block;
+    margin-top: 8px;
+    color: var(--muted);
+    line-height: 1.5;
+    max-width: 560px;
+}
+
+.dashboard-section .pagination-controls { padding-top: 18px; border-top: 1px solid #f0ebf3; }
+
+
+
+/* ---------- Modern, restrained UniWorks refresh ---------- */
+:root {
+  --ink: #171717;
+  --black: #242424;
+  --muted: #68656d;
+  --bg: #ffffff;
+  --surface: #f7f7f8;
+  --border: #e8e6eb;
+  --shadow-sm: 0 2px 8px rgba(20, 20, 20, .04);
+  --shadow-md: 0 8px 24px rgba(20, 20, 20, .06);
+  --shadow-lg: 0 18px 42px rgba(20, 20, 20, .09);
+}
+
+/* A lighter, contemporary type system: still large, never chunky. */
+html, body, #root {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+h1, h2, h3, h4, h5, h6,
+.hero-title, .admin-heading h1, .dashboard-head h1,
+.jobs-header h1, .category-header h1, .form-card h1 {
+  font-family: 'Manrope', 'DM Sans', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.16;
+  color: #211c24;
+}
+h1 { font-size: clamp(2.15rem, 4vw, 3.25rem); }
+h2 { font-size: clamp(1.65rem, 2.8vw, 2.25rem); }
+h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+p, li, label, input, select, textarea {
+  line-height: 1.65;
+}
+.hero-title, .admin-heading h1, .form-card h1 {
+  color: var(--purple) !important;
+}
+
+/* Replace large purple slabs with white / soft neutral surfaces. */
+.jobs-header, .dashboard-head, .category-header {
+  color: var(--ink) !important;
+  background: #fff !important;
+  border: 1px solid var(--border);
+  border-radius: 18px !important;
+  box-shadow: none !important;
+}
+.jobs-header h1, .dashboard-head h1, .category-header h1 {
+  color: var(--purple) !important;
+}
+.jobs-header p, .dashboard-head p, .category-header p {
+  color: var(--muted) !important;
+}
+.jobs-header::before, .jobs-header::after,
+.dashboard-head::before, .dashboard-head::after,
+.category-header::before, .category-header::after {
+  display: none !important;
+}
+.hero-section {
+  background: linear-gradient(180deg, #faf8fb 0%, #fff 76%) !important;
+}
+.hero-blob { opacity: .22 !important; }
+.site-footer {
+  background: #202020 !important;
+  color: #fff;
+}
+.site-footer::before { height: 3px !important; }
+
+/* Keep brand colour as an accent rather than the default for every control. */
+.btn-black, .btn-black-small, .auth-submit {
+  background: #202020 !important;
+  border-color: #202020 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-black:hover, .btn-black-small:hover, .auth-submit:hover {
+  background: var(--purple-dark) !important;
+  border-color: var(--purple-dark) !important;
+}
+.btn-outline, .btn-outline-small, .btn-back {
+  color: var(--purple) !important;
+  border-color: #ded4e5 !important;
+  background: #fff !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.btn-outline:hover, .btn-outline-small:hover, .btn-back:hover {
+  background: #faf7fc !important;
+  border-color: var(--purple) !important;
+}
+.btn-gold {
+  color: #262026 !important;
+  box-shadow: none !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+.hero-badge, .hero-tag {
+  font-family: 'DM Sans', Arial, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: .01em !important;
+}
+.card, .category-card, .profile-card, .payment-card, .form-card,
+.stats-grid > div, .job-card, .application-card {
+  box-shadow: 0 4px 18px rgba(20, 20, 20, .045);
+}
+a { transition: color .18s ease; }
+:focus-visible {
+  outline-color: rgba(90, 20, 126, .55) !important;
+}
+@media (max-width: 650px) {
+  .hero-title { font-size: clamp(2rem, 8vw, 2.6rem) !important; }
+  .jobs-header, .dashboard-head, .category-header { padding: 24px !important; }
+}
